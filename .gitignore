@@ -10,6 +10,7 @@ Thumbs.db
 
 # Node
 node_modules/
+.cloudflare/
 
 # Personal photos — keep the folder, ignore its contents
 images/*
